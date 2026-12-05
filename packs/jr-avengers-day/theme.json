@@ -1,0 +1,31 @@
+{
+  "id": "jr-avengers-day",
+  "name": "Avengers Day",
+  "author": "Jr_pixs",
+  "version": "1.0.1",
+  "description": "Six superhero portrait cards, coordinated menus and a silent start-up animation.",
+  "brands": [
+    "kia",
+    "hyundai"
+  ],
+  "light": true,
+  "colors": {
+    "background": [
+      "#E3E7ED",
+      "#E3E7ED",
+      "#E3E7ED",
+      "#E3E7ED"
+    ],
+    "glow1": "#00000000",
+    "glow2": "#00000000",
+    "shade": "#223B4658",
+    "card": "#EAFFFFFF",
+    "subtext": "#45556B",
+    "accent": "#B82C36"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "cards": "cards",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "github": "mj05271991-afk"
+}
